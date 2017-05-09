@@ -3,7 +3,7 @@ One space after keywords like `if`
 ```java
 if (condition)
 ```
-One space between brace and bracket
+One space (no newline) between brace and bracket
 ```java
 int method() {
 ```
