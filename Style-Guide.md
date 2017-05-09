@@ -1,6 +1,3 @@
-
-
-# Style Guide
 Tabs are fine for indentation  
 One space after keywords like `if`
 ```java
