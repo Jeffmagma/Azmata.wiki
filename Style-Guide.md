@@ -24,11 +24,12 @@ Name classes in CamelCase aswell
 class SomeClass
 ```
 
-Spaces between math operators `+*-/`, but no extra spaces with brackets
+Spaces between math operators `+ * - / << >> & |`, but no extra spaces with brackets
 ```java
 array[i] = method((i * 1337 + 420) / 69 - 12);
 ```
 
+<!--- Sample class
 ```java
 class Sampleclass {
     int sample_variable;
@@ -43,4 +44,5 @@ class Sampleclass {
         k[1] = sampleMethod(420 + 49);
     }
 }
-        
+```
+-->
