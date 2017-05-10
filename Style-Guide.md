@@ -23,3 +23,24 @@ Name classes in CamelCase aswell
 ```java
 class SomeClass
 ```
+
+Spaces between math operators `+*-/`, but no extra spaces with brackets
+```java
+array[i] = method((i * 1337 + 420) / 69 - 12);
+```
+
+```java
+class Sampleclass {
+    int sample_variable;
+    private static final int SAMPLE_CONSTANT = 3;
+
+    private static int sampleMethod(int i) {
+        return SAMPLE_CONSTANT * i;
+    }
+
+    public static void main(String[] args) {
+        int[] k = new int[3];
+        k[1] = sampleMethod(420 + 49);
+    }
+}
+        
