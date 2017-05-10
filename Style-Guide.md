@@ -24,7 +24,7 @@ Name classes in CamelCase as well, but with first letter capitalized
 class SomeClass
 ```
 
-Spaces between math operators `+ * - / << >> & |`, but no extra spaces with brackets
+Spaces between math operators `+ * - / << >> & |`, but no extra spaces with `[] () <>` brackets
 ```java
 array[i] = method((i * 1337 + 420) / 69 - 12);
 ```
@@ -34,6 +34,11 @@ Dont declare arrays C-style
 int[] a = new int[4];
 ```
 (not `int a[] = new int[4];`)
+
+When declaring an array literal, place a space between the square bracket and first curly brace, but not inside the curly braces
+```java
+method(new int[] {1, 2, 3});
+```
 
 <!--- Sample class
 ```java
