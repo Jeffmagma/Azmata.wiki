@@ -33,7 +33,7 @@ Dont declare arrays C-style
 ```java
 int[] a = new int[4];
 ```
-(not `int a[] = new int[4];')
+(not `int a[] = new int[4];`)
 
 <!--- Sample class
 ```java
