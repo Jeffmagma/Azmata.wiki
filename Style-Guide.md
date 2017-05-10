@@ -19,7 +19,7 @@ Name methods in camelCase
 ```java
 void someMethod()
 ```
-Name classes in CamelCase aswell
+Name classes in CamelCase as well, but with first letter capitalized
 ```java
 class SomeClass
 ```
