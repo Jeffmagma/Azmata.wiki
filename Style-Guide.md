@@ -29,6 +29,12 @@ Spaces between math operators `+ * - / << >> & |`, but no extra spaces with brac
 array[i] = method((i * 1337 + 420) / 69 - 12);
 ```
 
+Dont declare arrays C-style
+```java
+int[] a = new int[4];
+```
+(not `int a[] = new int[4];')
+
 <!--- Sample class
 ```java
 class Sampleclass {
@@ -44,5 +50,4 @@ class Sampleclass {
         k[1] = sampleMethod(420 + 49);
     }
 }
-```
--->
+```-->
