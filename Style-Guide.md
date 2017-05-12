@@ -25,8 +25,10 @@ class SomeClass
 ```
 
 Spaces between math operators `+ * - / << >> & |`, but no extra spaces with `[] () <>` brackets
+Also, use the parent interface when inializing things like lists or sets, and don't use explicit type arguments
 ```java
 array[i] = method((i * 1337 + 420) / 69 - 12);
+List<String> string_list = new ArrayList<>();
 ```
 
 Dont declare arrays C-style
