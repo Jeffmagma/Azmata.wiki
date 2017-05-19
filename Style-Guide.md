@@ -15,6 +15,10 @@ Name constants with ALL_CAPS
 ```java
 final int SOME_CONSTANT;
 ```
+Additionally, use the constants that are in ALL_CAPS if you have a choice
+```java
+color = Color.WHITE;
+```
 Name methods in camelCase
 ```java
 void someMethod()
@@ -40,6 +44,11 @@ int[] a = new int[4];
 When declaring an array literal, place a space between the square bracket and first curly brace, but not inside the curly braces
 ```java
 method(new int[] {1, 2, 3});
+```
+Use key bindings, not KeyListeners
+```java
+getInputMap().put(/* key */, "action");
+getActionMap().put("action", new AbstractAction() { ... };
 ```
 
 <!--- Sample class
